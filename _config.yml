@@ -43,3 +43,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor/
+
+posthog:
+  token: phc_AewMfdqrSdeRWXkU7CyWoUXNRe8M7F7nFNxcCe9WdBb2
+  api_host: https://us.i.posthog.com
+  defaults: "2026-08-30"
